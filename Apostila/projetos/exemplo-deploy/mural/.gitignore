@@ -1,0 +1,15 @@
+# Ambiente virtual: é recriado no servidor com pip install -r requirements.txt
+.venv/
+venv/
+
+# Segredos: cada computador tem o seu .env
+.env
+
+# Banco de dados: o do servidor tem os dados reais, o seu tem dados de teste
+*.db
+
+# Lixo gerado pelo Python e pelos editores
+__pycache__/
+*.pyc
+.vscode/
+.idea/

@@ -6,3 +6,4 @@ __pycache__/
 revisoes
 # env files
 .env*
+!.env.exemplo

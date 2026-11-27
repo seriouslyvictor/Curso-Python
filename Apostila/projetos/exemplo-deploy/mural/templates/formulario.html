@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block conteudo %}
+  <form method="post" class="formulario">
+    <label>Seu nome <input name="autor" value="{{ autor }}" maxlength="60"></label>
+    <label>Recado <textarea name="texto" rows="4" maxlength="500">{{ texto }}</textarea></label>
+    <button class="botao">Publicar</button>
+  </form>
+{% endblock %}

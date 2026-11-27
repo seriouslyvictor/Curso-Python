@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f4f5; color: #18181b; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background: #0369a1; }
+.marca { color: #fff; font-weight: 700; text-decoration: none; font-size: 1.2rem; }
+main { max-width: 640px; margin: 2rem auto; padding: 0 1rem; display: grid; gap: 1rem; }
+.botao { background: #fff; color: #0369a1; border: 0; border-radius: 8px; padding: .55rem 1rem; font-weight: 600; text-decoration: none; cursor: pointer; }
+.formulario .botao { background: #0369a1; color: #fff; justify-self: start; }
+.recado, .formulario { background: #fff; border-radius: 12px; padding: 1rem 1.25rem; box-shadow: 0 1px 3px #0001; }
+.recado p { margin: 0 0 .5rem; white-space: pre-wrap; }
+.recado small, .vazio { color: #71717a; }
+.formulario { display: grid; gap: 1rem; }
+label { display: grid; gap: .35rem; font-weight: 600; }
+input, textarea { font: inherit; padding: .6rem; border: 1px solid #d4d4d8; border-radius: 8px; }
+.aviso { margin: 0; padding: .75rem 1rem; border-radius: 8px; }
+.aviso.sucesso { background: #dcfce7; color: #166534; }
+.aviso.erro { background: #fee2e2; color: #991b1b; }

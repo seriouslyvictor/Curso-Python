@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block conteudo %}
+  {% for recado in recados %}
+    <article class="recado">
+      <p>{{ recado["texto"] }}</p>
+      <small>{{ recado["autor"] }} · {{ recado["criado_em"] }}</small>
+    </article>
+  {% else %}
+    <p class="vazio">Nenhum recado ainda. Seja a primeira pessoa a escrever!</p>
+  {% endfor %}
+{% endblock %}
